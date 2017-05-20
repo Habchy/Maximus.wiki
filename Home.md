@@ -1,4 +1,4 @@
-🐋 **Welcome to the Maximus wiki!** 🐋
+[test](https://i.imgur.com/sgCojSK.png)🐋 **Welcome to the Maximus wiki!** 🐋
 
 😃 Thank you for using Maximus, developed by Lucky and Managed by Habchy.
 
