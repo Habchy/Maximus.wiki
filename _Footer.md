@@ -1,1 +1,0 @@
-![Maximus Background Logo](https://i.imgur.com/j949zUf.png)
