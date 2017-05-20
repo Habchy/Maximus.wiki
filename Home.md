@@ -2,6 +2,8 @@
 
 [![Developed by: Lucky and Managed by: Habchy](https://i.imgur.com/NvS6kAy.png)](https://github.com/Habchy)
 
+[![Click here for a guide on Maximus](https://i.imgur.com/na91gvs.png)](https://github.com/Habchy)
+
 📚 **For a guide on how to use the bot please visit:** [Guide](https://github.com/Habchy/Maximus/wiki/Guide)
 
 🐛 **Please feel free to report any requests or issues here:** [Issues/Bugs](https://github.com/Habchy/Maximus/issues)
