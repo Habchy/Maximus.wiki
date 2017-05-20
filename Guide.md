@@ -134,7 +134,19 @@ Example: mx!calc 5 - 5 or mx!calc 5 + 5
 
 --------------------------------------------------------------
 
-# 📄 Social (Coming Soon):
+# 📄 Social:
+
+>profile - Views the mentioned profile.
+
+Example: mx!profile @kyliejenner
+
+>profile create - Let's you make your profile.
+
+Usage: mx!profile create <timezone> <age> <email> <bio>
+
+Example: mx!profile create EST 23 habchybusiness@gmail.com I do stuff for stuff.
+
+>profile edit- Not set up yet. Coming soon!
 
 --------------------------------------------------------------
 
