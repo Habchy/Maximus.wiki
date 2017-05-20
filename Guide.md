@@ -6,7 +6,7 @@
 
 --------------------------------------------------------------
 
-# ⚙️ General:
+# 🏳️ General:
 
 >ping - Displays the bots latency. 
 
@@ -20,13 +20,13 @@ Example: Boston, MA
 
 >feedback - Allows you to write a feedback message that gets sent to us.
  
-Example: mx!feedback Your bot is awesome. ❤️
+Example: mx!feedback Your bot is awesome. 💗
 
 >invite - Gives you a link to invite Maximus.
 
 --------------------------------------------------------------
 
-# 🤣 Fun:
+# 🎉 Fun:
 
 >gif - Sends you a random gif.
 
@@ -56,7 +56,7 @@ Example: mx!penis @HughMungus
 
 --------------------------------------------------------------
 
-# 🔨 Moderation:
+# 🛠️ Moderation:
 
 >userinfo - Displays the mentioned users info. 
 
@@ -86,7 +86,7 @@ Example: mx!fight @rocky
 
 --------------------------------------------------------------
 
-# 📷 Image:
+# 🖼️ Image:
 
 >flip - Flips your avatar with the given degrees. 
 
@@ -100,7 +100,7 @@ Example: mx!flip 23 (This would flip your avatar 23 degrees)
 
 --------------------------------------------------------------
 
-# 💸 Currency:
+# 💵 Currency:
 
 >openbank - Opens a new bank account and gives you 250$ to start out with.
 
@@ -122,19 +122,19 @@ Example: mx!balance @donaldtrump
 
 --------------------------------------------------------------
 
-# 📱 Math (Beta and Currently Complicated):
+# 📱 Math:
 
->add - Adds 2-5 numbers.
+I know this is located in the general category of commands but I felt like it needed its own place.
 
-**In depth example of the addition system:**
+>calc - Calculates addition and subtraction.
 
-mx!add 2 5 5 would produce the result of 10. The two is specifying how many numbers you will add and the 5's are those numbers in this example.
+Usage: mx!calc <number> <sign> <number>
 
->subtract - Subtracts 2-5 numbers.
+Example: mx!calc 5 - 5 or mx!calc 5 + 5
 
-**In depth example of the subtraction system:**
+--------------------------------------------------------------
 
-mx!subtract 2 56 8 would produce the result of 48. The two is specifying how many numbers you will subtract and the 56 and 8 are those numbers in this example.
+# 📄 Social (Coming Soon):
 
 --------------------------------------------------------------
 
