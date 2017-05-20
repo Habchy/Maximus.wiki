@@ -2,7 +2,7 @@
 
 Thank you for using Maximus, developed by Lucky and Managed by Habchy.
 
-**For a guide on how to use the bot please visit:** Coming Soon
+**For a guide on how to use the bot please visit:** [Guide](https://github.com/Habchy/Maximus/wiki/Guide)
 
 **Please feel free to report any requests or issues here:** [Issues/Bugs](https://github.com/Habchy/Maximus/issues)
 
