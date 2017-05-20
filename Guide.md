@@ -6,13 +6,17 @@
 
 --------------------------------------------------------------
 
-# ⚙️General:
+# ⚙️ General:
 
->ping - Displays the bots latency. Example: 98ms
+>ping - Displays the bots latency. 
+
+Example: 98ms
 
 >info - Shows the general info about Maximus.
 
->weather - Gives you the weather on a specified city. Example: Boston, MA
+>weather - Gives you the weather on a specified city. 
+
+Example: Boston, MA
 
 >feedback - Allows you to write a feedback message that gets sent to us.
  
@@ -22,7 +26,7 @@ Example: mx!feedback Your bot is awesome. ❤️
 
 --------------------------------------------------------------
 
-# 🤣Fun:
+# 🤣 Fun:
 
 >gif - Sends you a random gif.
 
@@ -30,11 +34,17 @@ Example: mx!feedback Your bot is awesome. ❤️
 
 Example: #nsfw-maximus.
 
->teval - Gives a troll code evaluation. mx!teval Tryone
+>teval - Gives a troll code evaluation. 
 
->8ball - Seeks the truth and can predict the future. mx!ball Am I gay?
+Example: mx!teval Tryone
 
->insult - Insults the mentioned user. Example: mx!insult @yourenemy
+>8ball - Seeks the truth and can predict the future. 
+
+Example: mx!ball Am I gay?
+
+>insult - Insults the mentioned user. 
+
+Example: mx!insult @yourenemy
 
 >penis - Displays the mentioned users penis length. 100% accurate.
  
@@ -46,17 +56,21 @@ Example: mx!penis @HughMungus
 
 --------------------------------------------------------------
 
-# 🔨Moderation:
+# 🔨 Moderation:
 
->userinfo - Displays the mentioned users info. Example: mx!userinfo @Lucky
+>userinfo - Displays the mentioned users info. 
+
+Example: mx!userinfo @Lucky
 
 >serverinfo - Displays info about the server the command was issued in.
 
 --------------------------------------------------------------
 
-# 👊Fighting:
+# 👊 Fighting:
 
->fight - Starts a fight with the mentioned user. Example: mx!fight @rocky
+>fight - Starts a fight with the mentioned user. 
+
+Example: mx!fight @rocky
 
 **The following commands can only be used if you are in a fight with someone:**
 
@@ -72,7 +86,7 @@ Example: mx!penis @HughMungus
 
 --------------------------------------------------------------
 
-# 📷Image:
+# 📷 Image:
 
 >flip - Flips your avatar with the given degrees. 
 
@@ -86,23 +100,29 @@ Example: mx!flip 23 (This would flip your avatar 23 degrees)
 
 --------------------------------------------------------------
 
-# 💸Currency:
+# 💸 Currency:
 
 >openbank - Opens a new bank account and gives you 250$ to start out with.
 
 >money - Displays your bank balance.
 
->pay - Pays money to the mentioned user. Example: mx!pay @donaldtrump 1000000
+>pay - Pays money to the mentioned user. 
 
->bet - Bets the amount of money specified. Example: mx!bet 20
+Example: mx!pay @donaldtrump 1000000
 
->balance - Checks the balance of the mentioned user. Example: mx!balance @donaldtrump
+>bet - Bets the amount of money specified. 
+
+Example: mx!bet 20
+
+>balance - Checks the balance of the mentioned user. 
+
+Example: mx!balance @donaldtrump
 
 >leaderboard - Displays the overall balance leaderboard, so you can always see who's the richest.
 
 --------------------------------------------------------------
 
-# 📱Math (Beta and Currently Complicated):
+# 📱 Math (Beta and Currently Complicated):
 
 >add - Adds 2-5 numbers.
 
