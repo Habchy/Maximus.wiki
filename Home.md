@@ -4,8 +4,6 @@
 
 [![Click here for a guide on Maximus](https://i.imgur.com/na91gvs.png)](https://github.com/Habchy)
 
-📚 **For a guide on how to use the bot please visit:** [Guide](https://github.com/Habchy/Maximus/wiki/Guide)
-
 🐛 **Please feel free to report any requests or issues here:** [Issues/Bugs](https://github.com/Habchy/Maximus/issues)
 
 ➕ **Add the bot to your server by using this link:** [Invite](https://discordapp.com/oauth2/authorize?client_id=309807342634139649&scope=bot&permissions=2146958463)
