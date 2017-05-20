@@ -1,6 +1,6 @@
 [![Maximus Banner](https://i.imgur.com/sgCojSK.png)](https://github.com/Habchy/Maximus)
 
-😃 Thank you for using Maximus, developed by Lucky and Managed by Habchy.
+[![Developed by: Lucky and Managed by: Habchy](https://i.imgur.com/NvS6kAy.png)](https://github.com/Habchy)
 
 📚 **For a guide on how to use the bot please visit:** [Guide](https://github.com/Habchy/Maximus/wiki/Guide)
 
