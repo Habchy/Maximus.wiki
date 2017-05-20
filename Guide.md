@@ -6,7 +6,7 @@
 
 --------------------------------------------------------------
 
-# General:
+# ⚙️General:
 
 >ping - Displays the bots latency. Example: 98ms
 
@@ -14,21 +14,21 @@
 
 >weather - Gives you the weather on a specified city. Example: Boston, MA
 
->feedback - Allows you to write a feedback message that gets sent to us.
+>feedback - Allows you to write a feedback message that gets sent to us. Example: mx!feedback Your bot is awesome. ❤️
 
 >invite - Gives you a link to invite Maximus.
 
 --------------------------------------------------------------
 
-# Fun:
+# 🤣Fun:
 
 >gif - Sends you a random gif.
 
 >nsfw - Sends you a nude picture. This only works in a channel that begins with nsfw. Example: #nsfw-maximus.
 
->teval - Gives a troll code evaluation.
+>teval - Gives a troll code evaluation. mx!teval Tryone
 
->8ball - Helps you predict the future.
+>8ball - Seeks the truth and can predict the future. mx!ball Am I gay?
 
 >insult - Insults the mentioned user. Example: mx!insult @yourenemy
 
@@ -40,7 +40,7 @@
 
 --------------------------------------------------------------
 
-# Moderation:
+# 🔨Moderation:
 
 >userinfo - Displays the mentioned users info. Example: mx!userinfo @Lucky
 
@@ -48,7 +48,7 @@
 
 --------------------------------------------------------------
 
-# Fighting:
+# 👊Fighting:
 
 >fight - Starts a fight with the mentioned user. Example: mx!fight @rocky
 
@@ -66,7 +66,7 @@
 
 --------------------------------------------------------------
 
-# Image:
+# 📷Image:
 
 >flip - Flips your avatar with the given degrees. Example: mx!flip 23 (This would flip your avatar 23 degrees)
 
@@ -78,13 +78,13 @@
 
 --------------------------------------------------------------
 
-# Currency:
+# 💸Currency:
 
 >openbank - Opens a new bank account and gives you 250$ to start out with.
 
 >money - Displays your bank balance.
 
->pay - Pays money to the mentioned user. Example: mx!play @donaldtrump 1000000
+>pay - Pays money to the mentioned user. Example: mx!pay @donaldtrump 1000000
 
 >bet - Bets the amount of money specified. Example: mx!bet 20
 
@@ -94,7 +94,7 @@
 
 --------------------------------------------------------------
 
-# Math (Beta and Currently Complicated):
+# 📱Math (Beta and Currently Complicated):
 
 >add - Adds 2-5 numbers.
 
