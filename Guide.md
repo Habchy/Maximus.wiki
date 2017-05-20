@@ -15,7 +15,7 @@
 >weather - Gives you the weather on a specified city. Example: Boston, MA
 
 >feedback - Allows you to write a feedback message that gets sent to us. 
->Example: mx!feedback Your bot is awesome. ❤️
+Example: mx!feedback Your bot is awesome. ❤️
 
 >invite - Gives you a link to invite Maximus.
 
@@ -26,7 +26,7 @@
 >gif - Sends you a random gif.
 
 >nsfw - Sends you a nude picture. This only works in a channel that begins with nsfw. 
->Example: #nsfw-maximus.
+Example: #nsfw-maximus.
 
 >teval - Gives a troll code evaluation. mx!teval Tryone
 
@@ -35,7 +35,7 @@
 >insult - Insults the mentioned user. Example: mx!insult @yourenemy
 
 >penis - Displays the mentioned users penis length. 100% accurate. 
->Example: mx!penis @HughMungus
+Example: mx!penis @HughMungus
 
 >feminist - Triggers every feminist on sight. Be careful.
 
@@ -72,7 +72,7 @@
 # 📷Image:
 
 >flip - Flips your avatar with the given degrees. 
->Example: mx!flip 23 (This would flip your avatar 23 degrees)
+Example: mx!flip 23 (This would flip your avatar 23 degrees)
 
 >pixelate - Pixelates your avatar. Minecraft who?
 
