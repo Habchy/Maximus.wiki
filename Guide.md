@@ -142,13 +142,13 @@ Example: mx!profile @kyliejenner
 
 >profile create - Let's you make your profile.
 
-Usage: mx!profile create <timezone> <age> <email> <bio>
+Usage: mx!profile create 'timezone' 'age' 'email' 'bio'
 
 Example: mx!profile create EST 23 habchybusiness@gmail.com I do stuff for stuff.
 
 >profile edit - Allows you to change things on your profile.
 
-Usage: mx!profile edit <category> <new input>
+Usage: mx!profile edit 'category' 'new input'
 
 Categories: Age, Timezone, Email, Bio
 
