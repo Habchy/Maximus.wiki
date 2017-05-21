@@ -146,7 +146,13 @@ Usage: mx!profile create <timezone> <age> <email> <bio>
 
 Example: mx!profile create EST 23 habchybusiness@gmail.com I do stuff for stuff.
 
->profile edit- Not set up yet. Coming soon!
+>profile edit - Allows you to change things on your profile.
+
+Usage: mx!profile edit <category> <new input>
+
+Categories: Age, Timezone, Email, Bio
+
+Example: mx!profile edit bio I am the ultimate memer.
 
 --------------------------------------------------------------
 
