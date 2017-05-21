@@ -150,4 +150,10 @@ Example: mx!profile create EST 23 habchybusiness@gmail.com I do stuff for stuff.
 
 --------------------------------------------------------------
 
+# 🎵 Music:
+
+**Coming Soon 😮**
+
+--------------------------------------------------------------
+
 For any additional help contact **Lucky#7650** or **Habchy#1665** on Discord.
