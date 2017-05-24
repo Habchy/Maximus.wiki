@@ -1,1 +1,1 @@
-![Join our support server.](https://discordapp.com/api/guilds/306527050758488064/widget.png)
+[Join our support server](https://discordapp.com/api/guilds/306527050758488064/widget.png)
