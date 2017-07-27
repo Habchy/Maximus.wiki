@@ -157,7 +157,7 @@ Example: mx!profile edit bio I am the ultimate memer.
 --------------------------------------------------------------
 # $ Discoin
 
->discoin transfer - Uses Discoin Service To Transfer Money To Another Bot.
+>discoin transfer - Uses Discoin Service To Transfer Money To Another Bot.                                                                                                                                
 Usage : mx!discoin transfer 100 DTS
 
 For More Info On Discoin Visit Their Github 👍 :
