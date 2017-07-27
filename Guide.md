@@ -157,13 +157,15 @@ Example: mx!profile edit bio I am the ultimate memer.
 --------------------------------------------------------------
 # $ Discoin
 
->discoin transfer <amount> <3 Char. Currency Code> 
+>discoin transfer
+Usage : mx!discoin transfer 100 DTS
 Uses Discoin Service To Transfer Money To Another Bot!
 
 For More Info On Discoin Visit Their Github 👍 :
 https://github.com/austinhuang0131/Discoin
 
 >Discoin Automation 🌀 
+
 To Receive Your Money From Discoin Can Take Up Too (But not limited to) 13 Minutes!
 If You Do Not Receive Your Money Please Make A Dispute Here : https://discord.gg/YQEJt37
 And Also Contact Lucky#7650
